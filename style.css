@@ -1,0 +1,361 @@
+/* Logo y header con logo a la izquierda */
+.header-contenido {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    justify-content: flex-start;
+}
+.logo-header {
+    height: 120px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    
+}
+@media (max-width: 600px) {
+    .logo-header {
+        height: 40px;
+    }
+    .header-contenido {
+        gap: 0.7rem;
+    }
+}
+/* === EJEMPLOS DE USO DE COLORES SECUNDARIOS === */
+
+/* Botón secundario: naranja suave y marrón */
+.boton-secundario {
+    background: var(--color-naranja);
+    color: var(--color-marron);
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    transition: background 0.3s, color 0.2s;
+    cursor: pointer;
+}
+.boton-secundario:hover {
+    background: var(--color-mostaza);
+    color: var(--color-negro);
+}
+
+/* Título o detalle en marrón */
+.titulo-cafe, .detalle-cafe {
+    color: var(--color-marron);
+}
+
+/* Elemento premium: fondo dorado, texto negro */
+.destacado-premium {
+    background: var(--color-dorado);
+    color: var(--color-negro);
+    padding: 0.5em 1em;
+    border-radius: 8px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+/* Separador naranja */
+.separador {
+    border-bottom: 2px solid var(--color-naranja);
+    margin: 1em 0;
+}
+
+/* Icono o texto café */
+.icono-cafe {
+    color: var(--color-marron);
+}
+
+/*
+Usa estas clases en tu HTML, por ejemplo:
+<button class="boton-secundario">Ver más</button>
+<h2 class="titulo-cafe">Vasos edición limitada</h2>
+<span class="destacado-premium">Premium</span>
+<div class="separador"></div>
+<i class="icono-cafe">★</i>
+*/
+/*
+    === PALETA DE COLORES PROFESIONAL Y ATRACTIVA ===
+    Puedes cambiar la combinación de colores fácilmente editando las variables :root.
+    Sugerencias:
+    - Moderna/minimalista: fondo blanco/beige, títulos negros, botones verdes (ACTIVA por defecto)
+    - Cálida/acogedora: fondo crema, títulos marrón, botones naranja/verde musgo
+    - Premium/elegante: fondo gris claro/blanco, títulos negros, botones dorado/verde oscuro
+*/
+
+:root {
+     /* Colores principales */
+     --color-verde: #25D366; /* Botones de acción, acentos */
+     --color-verde-oscuro: #128C7E; /* Hover, premium */
+     --color-negro: #181818; /* Títulos, textos importantes */
+     --color-gris-oscuro: #333; /* Texto general */
+     --color-blanco: #fff; /* Fondo principal */
+     --color-beige: #f8f6f3; /* Fondo alternativo, cálido */
+
+     /* Colores secundarios / acentos */
+     --color-marron: #6d4c41; /* Marrón oscuro, títulos cálidos */
+     --color-naranja: #ffb347; /* Naranja suave, botones secundarios */
+     --color-mostaza: #e1ad01; /* Mostaza, acento cálido */
+     --color-dorado: #bfa14a; /* Premium, botones elegantes */
+     --color-gris-claro: #f4f4f4; /* Fondo tarjetas, premium */
+}
+
+/*
+    Para cambiar la combinación:
+    - Moderna/minimalista: fondo --color-blanco, títulos --color-negro, botones --color-verde
+    - Cálida/acogedora: fondo --color-beige, títulos --color-marron, botones --color-naranja o --color-verde
+    - Premium/elegante: fondo --color-gris-claro, títulos --color-negro, botones --color-dorado o --color-verde-oscuro
+*/
+/*
+   === Tipografía moderna con Google Fonts ===
+   Puedes cambiar la combinación de fuentes fácilmente:
+   - Roboto (cuerpo), Montserrat (títulos) [ACTIVA por defecto]
+   - Open Sans (cuerpo), Raleway (títulos): descomenta la sección correspondiente
+   - Lato (cuerpo y títulos): descomenta la sección correspondiente
+*/
+
+/* Fuente para el cuerpo de texto */
+body, p, li, input, button, a, span {
+    font-family: 'Roboto', Arial, sans-serif;
+    /* Para Open Sans como cuerpo, usa:
+    font-family: 'Open Sans', Arial, sans-serif;
+    */
+    /* Para Lato en todo, usa:
+    font-family: 'Lato', Arial, sans-serif;
+    */
+    color: var(--color-gris-oscuro);
+}
+
+/* Fuente para títulos */
+h1, h2, h3, h4, h5, h6, .titulo, header h1 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 700;
+    color: var(--color-negro); /* Títulos principales marrón */
+    /* Para Raleway como títulos, usa:
+    font-family: 'Raleway', Arial, sans-serif;
+    */
+    /* Para Lato en todo, usa:
+    font-family: 'Lato', Arial, sans-serif;
+    */
+    /* Para cálido: color: var(--color-marron); */
+    /* Para premium: color: var(--color-negro); */
+}
+
+/*
+   Para cambiar la combinación de fuentes:
+   - Open Sans + Raleway: cambia las reglas anteriores por las comentadas.
+   - Lato en todo: cambia ambas reglas por Lato.
+*/
+/* Botones de cantidad y eliminar en el carrito */
+.carrito-lista {
+    padding: 0;
+}
+
+
+.carrito-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--color-gris-claro); /* Fondo item carrito */
+    border-radius: 7px;
+    padding: 0.5rem 0.7rem;
+    margin-bottom: 0.5rem;
+    opacity: 1;
+    transition: opacity 0.3s, transform 0.3s;
+    /* Para cálido: background: var(--color-beige); */
+    /* Para premium: background: var(--color-blanco); */
+}
+
+.carrito-item.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInCarrito 0.4s forwards;
+}
+@keyframes fadeInCarrito {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.carrito-item.fade-out {
+    opacity: 1;
+    animation: fadeOutCarrito 0.3s forwards;
+}
+@keyframes fadeOutCarrito {
+    to {
+        opacity: 0;
+        transform: translateX(40px);
+        height: 0;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+.cantidad-controles {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.cantidad-btn {
+    background: #e0e0e0;
+    color: var(--color-verde);
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cantidad-btn:hover {
+    background: var(--color-verde);
+    color: var(--color-blanco);
+}
+
+.eliminar-btn {
+    background: transparent;
+    color: #e74c3c;
+    border: none;
+    font-size: 1.2rem;
+    margin-left: 0.7rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.eliminar-btn:hover {
+    color: #c0392b;
+}
+
+/* Responsive: botones más grandes en móvil */
+@media (max-width: 600px) {
+    .cantidad-btn, .eliminar-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 1.5rem;
+    }
+}
+/* Reset y estilo básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Tipografía ya definida arriba */
+    background: var(--color-beige); /* Fondo principal: beige cálido */
+    color: var(--color-marron); /* Texto general marrón */
+}
+
+header {
+    background: var(--color-dorado); /* Header: naranja suave */
+    color: var(--color-marron); /* Texto header marrón */
+    letter-spacing: 1px;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* Layout principal con grid */
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* productos / carrito */
+    gap: 2rem;
+    padding: 2rem;
+}
+
+/* Productos */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.producto {
+    background: var(--color-gris-claro); /* Fondo tarjeta producto */
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.producto img {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+.producto h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-negro);
+    /* Para cálido: color: var(--color-marron); */
+    /* Para premium: color: var(--color-negro); */
+}
+
+.producto p {
+    font-weight: bold;
+    margin-bottom: 0.8rem;
+    color: var(--color-marron); /* Precio marrón */
+}
+
+button {
+    background: var(--color-dorado); /* Botón principal naranja */
+    color: var(--color-marron); /* Texto botón marrón */
+    font-weight: 500;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: background 0.3s, transform 0.2s;
+}
+button:hover {
+    background: var(--color-blanco); /* Hover mostaza */
+    color: var(--color-negro);
+    transform: scale(1.05);
+}
+
+/* Carrito */
+.carrito {
+    background: var(--color-beige); /* Fondo carrito cálido */
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    min-width: 250px;
+    max-width: 100%;
+    /* Para cálido: background: var(--color-beige); */
+    /* Para premium: background: var(--color-gris-claro); */
+}
+
+.carrito ul {
+    list-style: none;
+    margin-bottom: 1rem;
+}
+
+.carrito li {
+    margin-bottom: 0.5rem;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr; /* todo en una columna */
+    }
+    .productos {
+        grid-template-columns: 1fr 1fr; /* 2 columnas en productos */
+    }
+    .producto img {
+        max-width: 100%;
+    }
+}

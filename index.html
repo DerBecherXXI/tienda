@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vasos Térmicos</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Roboto (cuerpo), Montserrat (títulos) -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:700,800&display=swap" rel="stylesheet">
+    <!-- Google Fonts: Open Sans (cuerpo), Raleway (títulos) -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Raleway:700,800&display=swap" rel="stylesheet">
+    <!-- Google Fonts: Lato (cuerpo y títulos) -->
+    <link href="https://fonts.googleapis.com/css?family=Lato:400,700,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+    <div class="header-contenido">
+        <img src="img/Adobe Express - file.png" alt="Logo Der Becher" class="logo-header">
+        <h1>Der Becher</h1>
+    </div>
+    </header>
+
+    <main>
+        <section class="productos">
+            <div class="producto">
+                <img src="img/VASO.png" alt="Vaso 1">
+                <h2>Vaso Modelo A</h2>
+                <p>$1500</p>
+                <button class="agregar" data-nombre="Vaso Modelo A" data-precio="1500">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="img/Gemini_Generated_Image_j3rpnwj3rpnwj3rp.png" alt="Vaso 2">
+                <h2 class="titulo-cafe">Vaso Modelo B</h2>
+                <p>$1800</p>
+                <button class="agregar" data-nombre="Vaso Modelo B" data-precio="1800">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="img/Gemini_Generated_Image_8mly048mly048mly.png" alt="Vaso 3">
+                <h2>Vaso Modelo C </h2>
+                <p>$2000</p>
+                <button class="agregar" data-nombre="Vaso Modelo C" data-precio="2000">Agregar al carrito</button>
+            </div>
+        </section>
+
+        <aside class="carrito">
+            <h2><img src="cart_icons_pack/minimal_black.svg" alt="carrito" width="25px">  Carrito</h2>
+            <ul id="lista-carrito" class="carrito-lista"></ul>
+            <p>Total: $<span id="total">0</span></p>
+            <a id="whatsapp-link" href="#" target="_blank">
+                <button>Comprar por WhatsApp</button>
+            </a>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
